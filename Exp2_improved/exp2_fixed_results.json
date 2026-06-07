@@ -1,0 +1,36 @@
+{
+  "experiment": "2_fixed",
+  "fixes": [
+    "double-preprocessing",
+    "albumentations-rain",
+    "motion-blur-severity"
+  ],
+  "sanity_clean_acc": 0.8952,
+  "baseline_results": {
+    "Clean": 0.8952,
+    "Motion Blur": 0.6116,
+    "Fog": 0.8959,
+    "Rain": 0.1627,
+    "Gaussian Noise": 0.41,
+    "Brightness": 0.8699,
+    "Low Light": 0.8896
+  },
+  "weather_results": {
+    "Clean": 0.927,
+    "Motion Blur": 0.6702,
+    "Fog": 0.929,
+    "Rain": 0.3053,
+    "Gaussian Noise": 0.7266,
+    "Brightness": 0.9002,
+    "Low Light": 0.9242
+  },
+  "delta_pp": {
+    "Clean": 3.17,
+    "Motion Blur": 5.87,
+    "Fog": 3.31,
+    "Rain": 14.26,
+    "Gaussian Noise": 31.66,
+    "Brightness": 3.03,
+    "Low Light": 3.46
+  }
+}
