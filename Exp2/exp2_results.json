@@ -1,0 +1,33 @@
+{
+  "experiment": 2,
+  "model_arch": "efficientnetb3",
+  "img_size": 64,
+  "weather_severity": 3,
+  "clean_model_results": {
+    "Clean": 0.8952,
+    "Motion Blur": 0.6116,
+    "Fog": 0.8959,
+    "Rain": 0.1682,
+    "Gaussian Noise": 0.41,
+    "Brightness": 0.8699,
+    "Low Light": 0.8896
+  },
+  "weather_model_results": {
+    "Clean": 0.9156,
+    "Motion Blur": 0.6568,
+    "Fog": 0.9192,
+    "Rain": 0.2238,
+    "Gaussian Noise": 0.6082,
+    "Brightness": 0.8929,
+    "Low Light": 0.9173
+  },
+  "delta_pp": {
+    "Clean": 2.03,
+    "Motion Blur": 4.53,
+    "Fog": 2.33,
+    "Rain": 5.56,
+    "Gaussian Noise": 19.83,
+    "Brightness": 2.3,
+    "Low Light": 2.76
+  }
+}
