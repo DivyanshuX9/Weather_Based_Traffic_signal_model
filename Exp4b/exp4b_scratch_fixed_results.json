@@ -1,0 +1,21 @@
+{
+  "experiment": "4b_scratch_fixed",
+  "bugs_fixed": [
+    "BUG1: stale dataset \u2014 fresh arrays reloaded",
+    "BUG2: LR 1e-3 \u2192 1e-4 with warmup+cosine schedule",
+    "BUG3: EarlyStopping patience 8 \u2192 12",
+    "BUG4: epochs 35 \u2192 60"
+  ],
+  "scratch_fixed": {
+    "top1": 0.0861,
+    "top3": 0.1099
+  },
+  "transfer_reference": {
+    "top1": 0.948,
+    "top3": 0.9909
+  },
+  "transfer_advantage_pp": {
+    "top1": 86.19,
+    "top3": 88.1
+  }
+}
