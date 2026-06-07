@@ -1,0 +1,52 @@
+{
+  "experiment": "3_and_4",
+  "model_arch": "efficientnetb3",
+  "img_size": 64,
+  "btsd_classes": 62,
+  "shared_classes_evaluated": 28,
+  "exp3_zero_shot": {
+    "clean_model_top1": 0.0138,
+    "clean_model_top3": 0.099,
+    "weather_model_top1": 0.0228,
+    "weather_model_top3": 0.1163,
+    "per_class": {
+      "Speed limit (30km/h)": 0.0,
+      "Speed limit (50km/h)": 0.0,
+      "Speed limit (70km/h) end": 0.0,
+      "Speed limit (80km/h)": 0.0,
+      "Speed limit (100km/h)": 0.0,
+      "Speed limit (120km/h)": 0.0,
+      "No overtaking": 0.0,
+      "Right of way": 0.1429,
+      "Yield": 0.0,
+      "Stop": 0.0,
+      "No vehicles": 0.0,
+      "No entry": 0.0,
+      "General caution": 0.0055,
+      "Dangerous curve left": 0.1311,
+      "Dangerous curve right": 0.0,
+      "Bumpy road": 0.0,
+      "Slippery road": 0.0,
+      "Road work": 0.0,
+      "Traffic signals": 0.0,
+      "Children crossing": 0.0,
+      "Ice/snow": 0.0,
+      "Turn right ahead": 0.0,
+      "Ahead only": 1.0,
+      "Keep right": 0.0968,
+      "Roundabout mandatory": 0.0
+    }
+  },
+  "exp4_scratch_baseline": {
+    "top1": 0.0067,
+    "top3": 0.0948
+  },
+  "exp4_transfer": {
+    "top1": 0.948,
+    "top3": 0.9909
+  },
+  "gains": {
+    "transfer_vs_scratch_pp": 94.13,
+    "transfer_vs_zeroshot_pp": 92.52
+  }
+}
