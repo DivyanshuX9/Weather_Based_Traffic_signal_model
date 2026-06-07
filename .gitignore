@@ -1,0 +1,7 @@
+/BelgiumTSC
+/BelgiumTSC_Testing
+/BelgiumTSC_Training
+/BelgiumTSC.zip
+
+*.keras
+*.h5
